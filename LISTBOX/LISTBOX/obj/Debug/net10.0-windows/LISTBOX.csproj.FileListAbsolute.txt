@@ -1,0 +1,16 @@
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\bin\Debug\net10.0-windows\LISTBOX.exe
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\bin\Debug\net10.0-windows\LISTBOX.deps.json
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\bin\Debug\net10.0-windows\LISTBOX.runtimeconfig.json
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\bin\Debug\net10.0-windows\LISTBOX.dll
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\bin\Debug\net10.0-windows\LISTBOX.pdb
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\LISTBOX.Form1.resources
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\LISTBOX.csproj.GenerateResource.cache
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\LISTBOX.GeneratedMSBuildEditorConfig.editorconfig
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\LISTBOX.AssemblyInfoInputs.cache
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\LISTBOX.AssemblyInfo.cs
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\LISTBOX.csproj.CoreCompileInputs.cache
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\LISTBOX.dll
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\refint\LISTBOX.dll
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\LISTBOX.pdb
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\LISTBOX.genruntimeconfig.cache
+C:\EVER SOLIS\Proyectos visual\LISTBOX\LISTBOX\obj\Debug\net10.0-windows\ref\LISTBOX.dll
